@@ -19,14 +19,22 @@ export const metadata: Metadata = {
   description: "Frontend Developer Portfolio",
 };
 
+// Qo'shimcha tip e'lon qilib olamiz
+type SupportedLangs = "uz" | "en";
+
 export default async function RootLayout({
   children,
   params,
 }: Readonly<{
   children: React.ReactNode;
-  params: Promise<{ lang: "uz" | "en" }>;
+  // Next.js build-dan o'tishi uchun bu yer string bo'lishi shart
+  params: Promise<{ lang: string }>;
 }>) {
-  const { lang } = await params;
+  const resolvedParams = await params;
+
+  // Bu yerda o'zimizga kerakli 'uz' | 'en' tipiga o'tkazib olamiz
+  const lang = resolvedParams.lang as SupportedLangs;
+
   const dict = await getDictionary(lang);
 
   return (
