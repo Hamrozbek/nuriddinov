@@ -1,0 +1,83 @@
+{
+  "navbar": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "work": "Work Experience",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "Frontend Engineer",
+    "greeting": "Hamrozbek",
+    "surname": "Nuriddinov",
+    "description": "I professionally develop complex corporate platforms and high-performance frontend systems using Next.js and TypeScript.",
+    "cta": "Contact Me",
+    "exp": "Years Exp",
+    "projects": "Projects Done",
+    "satisfaction": "Satisfaction"
+  },
+  "about": {
+    "title": "About Me",
+    "story_p1": "Since entering the frontend ecosystem, my core mission has been delivering highly optimized, production-ready systems that solve real business problems. Having built a strong foundation in the Frontend Standard Course at Najot Ta'lim.",
+    "story_p2": "My goal is to simplify business operations and accelerate growth through smart, data-driven web solutions. I combine deep technical expertise with a solid understanding of business logic to ensure that every product I build not only functions flawlessly but also delivers measurable real-world results.",
+    "location_title": "Location",
+    "location_value": "Tashkent, Uzbekistan",
+    "experience_title": "Experience",
+    "experience_value": "0.5+ years",
+    "specialty_title": "Specialty",
+    "specialty_value": "Frontend Engineer | Next.js, React & TypeScript Specialist | Mobile Developer"
+  },
+  "skills": {
+    "skills_title": "Skills",
+    "tech_frontend_title": "Frontend Development",
+    "tech_tools_title": "Tools & Platforms",
+    "tech_engineering_title": "Engineering & Soft Skills",
+    "skill_clean_code": "Clean Code",
+    "skill_perf_opt": "Performance Optimization",
+    "skill_seo": "SEO Basics",
+    "soft_teamwork": "Teamwork",
+    "soft_communication": "Communication",
+    "soft_problem_solving": "Problem Solving",
+    "soft_time_management": "Time Management",
+    "soft_adaptability": "Adaptability"
+  },
+  "projects": {
+    "projects_title": "Projects",
+    "project_view_live": "View Project",
+    "project_view_code": "View Code",
+    "cat_admin_portal": "Admin Portal",
+    "cat_travel": "Travel Platform",
+    "cat_corporate": "Corporate Website",
+    "tashkent_portal_desc": "Official portal of Tashkent Region administration providing transparent information and digital services. Focused on user-friendly interface and easy access to regional resources.",
+    "eastway_desc": "A modern travel platform showcasing hotels and tours across four countries. Built with HTML, CSS, and React, focusing on clean UI, smooth navigation, and a user-friendly experience.",
+    "metallix_desc": "Metallix is a modern metal construction company based in Tashkent, Uzbekistan. We specialize in the manufacturing of metal structures, metal grilles, and custom-designed solutions for industrial and commercial projects.",
+    "future_travel_desc": "A modern and fully dynamic travel agency platform designed for seamless tour discovery and booking experiences."
+  },
+  "experience": {
+    "exp_title": "Work Experience",
+    "proger_role": "Intern Frontend Developer",
+    "proger_period": "Octobr 2025 - April 2026",
+    "proger_task1": "Developing high-performance web applications using React.js and Next.js.",
+    "proger_task2": "Building clean, dynamic, and responsive UI interfaces using Tailwind CSS.",
+    "proger_task3": "Collaborating closely with backend engineering teams to integrate APIs and enhance web optimization.",
+    "project_desc": "I gained practical experience working with modern frontend development and backend teams.",
+    "work_time_type": "Full Time"
+  },
+  "contact": {
+    "contact_title": "Contact",
+    "contact_subtitle": "Let's work together on your next project",
+    "contact_info_title": "Contact Info",
+    "contact_loc": "Tashkent, Uzbekistan",
+    "contact_follow": "Follow Me",
+    "form_name": "Your Name",
+    "form_email": "Email or Phone Number",
+    "form_msg": "Your Message",
+    "form_btn": "Send Message",
+    "form_sending": "Sending...",
+    "form_success": "Sent successfully!"
+  },
+  "footer": {
+    "footer_rights": "All rights reserved."
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "navbar": {
+    "home": "Asosiy",
+    "about": "Haqimda",
+    "skills": "Ko'nikmalar",
+    "projects": "Loyihalar",
+    "work": "Ish tajribasi",
+    "contact": "Aloqa"
+  },
+  "hero": {
+    "badge": "Frontend muhandisi",
+    "greeting": "Hamrozbek",
+    "surname": "Nuriddinov",
+    "description": "Murakkab korporativ platformalar va yuqori yuklamalarga chidamli frontend tizimlarini Next.js hamda TypeScript yordamida professional darajada ishlab chiqaman.",
+    "cta": "Men bilan bog'laning",
+    "exp": "Yillik Tajriba",
+    "projects": "Bajarilgan Loyihalar",
+    "satisfaction": "Mijoz Mamnuniyati"
+  },
+  "about": {
+    "title": "Men Haqimda",
+    "story_p1": "Frontend olamiga qadam qoʻyganimdan buyon maqsadim shunchaki interfeyslar chizish emas, balki biznes muammolarini hal qiluvchi, mukammal optimizatsiya qilingan tizimlar yaratish boʻlib kelgan. Najot Ta'lim muassasasida Frontend Standart yoʻnalishida chuqur fundamental bilim olganman.",
+    "story_p2": "Mening maqsadim — aqlli, ma'lumotlarga asoslangan veb-yechimlar orqali biznes operatsiyalarini soddalashtirish va o'sishni tezlashtirishda yordam berishdir. Men chuqur texnik tajribani biznes mantiqi haqidagi mustahkam tushuncha bilan uyg'unlashtirib, har bir yaratgan mahsulotim nafaqat mukammal ishlashini, balki o'lchanadigan aniq natijalarni ta'minlashiga harakat qilaman.",
+    "location_title": "Joylashuv",
+    "location_value": "Toshkent, O'zbekiston",
+    "experience_title": "Tajriba",
+    "experience_value": "0.5+ yil",
+    "specialty_title": "Ixtisoslik",
+    "specialty_value": "Frontend Muhandis | Next.js, React & TypeScript Mutaxassisi | Mobile Dasturchi"
+  },
+  "skills": {
+    "skills_title": "Ko'nikmalar",
+    "tech_frontend_title": "Frontend Dasturlash",
+    "tech_tools_title": "Asboblar va Platformalar",
+    "tech_engineering_title": "Muhandislik va Shaxsiy Sifatlar",
+    "skill_clean_code": "Toza kod yozish",
+    "skill_perf_opt": "Samaradorlikni oshirish",
+    "skill_seo": "SEO Asoslari",
+    "soft_teamwork": "Jamoaviy ishlash",
+    "soft_communication": "Muloqot qilish",
+    "soft_problem_solving": "Muammolarni hal qilish",
+    "soft_time_management": "Vaqtni boshqarish",
+    "soft_adaptability": "Moslashuvchanlik"
+  },
+  "projects": {
+    "projects_title": "Loyihalar",
+    "project_view_live": "Loyihani ko'rish",
+    "project_view_code": "Kod manbasi",
+    "cat_admin_portal": "Ma'muriy Portal",
+    "cat_travel": "Sayohat Platformasi",
+    "cat_corporate": "Korporativ Veb-sayt",
+    "tashkent_portal_desc": "Shaffof ma'lumotlar va raqamli xizmatlarni taqdim etuvchi Toshkent viloyati hokimiyatining rasmiy portali. Foydalanuvchilarga qulay interfeys va mintaqaviy resurslarga oson kirishga qaratilgan.",
+    "eastway_desc": "To'rt mamlakat bo'ylab mehmonxonalar va turlarni namoyish etuvchi zamonaviy sayohat platformasi. HTML, CSS va React yordamida yaratilgan bo'lib, toza interfeys, ravon navigatsiya va foydalanuvchilar uchun qulay tajribaga qaratilgan.",
+    "metallix_desc": "Metallix - O'zbekistonning Toshkent shahrida joylashgan zamonaviy metall konstruktsiyalar kompaniyasi. Biz sanoat va tijorat loyihalari uchun metall konstruksiyalar, metall panjaralar va maxsus ishlab chiqilgan yechimlar ishlab chiqarishga ixtisoslashganmiz.",
+    "future_travel_desc": "Sayohat agentliklari va turlar xizmatini taklif etuvchi, foydalanuvchilarga qulay dinamik qidiruv tizimiga ega zamonaviy turizm veb-sayti."
+  },
+  "experience": {
+    "exp_title": "Ish Tajribasi",
+    "proger_role": "Stajior Frontend Dasturchi",
+    "proger_period": "Oktyabr 2025 - Aprel 2026",
+    "proger_task1": "HTML, CSS, JavaScript, React.js, Next.js yordamida UI komponentlarini ishlab chiqdim",
+    "proger_task2": "Tailwind CSS yordamida har qanday ekran o'lchamiga moslashuvchi (responsive) va toza UI komponentlarini yaratish.",
+    "proger_task3": "Backend dasturchilar bilan birga API'larni integratsiya qilish va loyiha tezligini optimallashtirish.",
+    "project_desc": "Zamonaviy frontend ishlanmasi va backend jamoalari bilan hamkorlikda amaliy tajriba orttirdim.",
+    "work_time_type": "To'liq stavka"
+  },
+  "contact": {
+    "contact_title": "Bog'lanish",
+    "contact_subtitle": "Keyingi loyihangizda birgalikda ishlaymiz",
+    "contact_info_title": "Aloqa Ma'lumotlari",
+    "contact_loc": "Toshkent, O'zbekiston",
+    "contact_follow": "Kuzatish",
+    "form_name": "Ismingiz",
+    "form_email": "Email yoki Telefon Raqamingiz",
+    "form_msg": "Xabaringiz",
+    "form_btn": "Xabar Yuborish",
+    "form_sending": "Yuborilmoqda...",
+    "form_success": "Muvaffaqiyatli yuborildi!"
+  },
+  "footer":{
+    "footer_rights": "Barcha huquqlar himoyalangan."
+  }
+}
